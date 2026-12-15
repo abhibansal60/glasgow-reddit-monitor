@@ -1,134 +1,17 @@
 {
   "matches": [
     {
-      "timestamp": "2026-05-10T17:49:55.589932",
-      "post_id": "1t9ddmg",
-      "subreddit": "glasgow",
-      "title": "Free ticket for Joey Valence & Brae at the Barrowlands tonight",
-      "author": "BenderRodrigezz",
-      "score": 2,
-      "created_utc": 1778434584.0,
-      "matched_keywords": [
-        "free ticket"
-      ],
-      "url": "https://reddit.com/r/glasgow/comments/1t9ddmg/free_ticket_for_joey_valence_brae_at_the/"
-    },
-    {
-      "timestamp": "2026-05-12T13:24:49.469519",
-      "post_id": "1tb0jeo",
-      "subreddit": "glasgow",
-      "title": "Matteo Mancuso 13/05/26",
-      "author": "sc0toma",
-      "score": 2,
-      "created_utc": 1778589896.0,
-      "matched_keywords": [
-        "spare ticket"
-      ],
-      "url": "https://reddit.com/r/glasgow/comments/1tb0jeo/matteo_mancuso_130526/"
-    },
-    {
-      "timestamp": "2026-05-13T08:16:10.453481",
-      "post_id": "1tbqbnt",
-      "subreddit": "glasgow",
-      "title": "Daily Chat & What's On - The OG Steamie - 13/05/26",
-      "author": "Veloglasgow",
-      "score": 1,
-      "created_utc": 1778650320.0,
-      "matched_keywords": [
-        "free entry"
-      ],
-      "url": "https://reddit.com/r/glasgow/comments/1tbqbnt/daily_chat_whats_on_the_og_steamie_130526/"
-    },
-    {
-      "timestamp": "2026-05-21T08:20:47.550915",
-      "post_id": "1tjb2ls",
-      "subreddit": "glasgow",
-      "title": "Daily Chat & What's On - The OG Steamie - 21/05/26",
-      "author": "Veloglasgow",
-      "score": 3,
-      "created_utc": 1779342065.0,
-      "matched_keywords": [
-        "free entry"
-      ],
-      "url": "https://reddit.com/r/glasgow/comments/1tjb2ls/daily_chat_whats_on_the_og_steamie_210526/"
-    },
-    {
-      "timestamp": "2026-05-22T20:41:20.572815",
-      "post_id": "1tktxea",
-      "subreddit": "glasgow",
-      "title": "Cheapest place for booze",
-      "author": "Idontlikemozzarella",
-      "score": 0,
-      "created_utc": 1779479521.0,
-      "matched_keywords": [
-        "free entry"
-      ],
-      "url": "https://reddit.com/r/glasgow/comments/1tktxea/cheapest_place_for_booze/"
-    },
-    {
-      "timestamp": "2026-05-23T18:43:32.853192",
-      "post_id": "1tlof2r",
-      "subreddit": "glasgow",
-      "title": "Pinkpantheress",
-      "author": "nimm0n",
-      "score": 3,
-      "created_utc": 1779561400.0,
-      "matched_keywords": [
-        "free ticket"
-      ],
-      "url": "https://reddit.com/r/glasgow/comments/1tlof2r/pinkpantheress/"
-    },
-    {
-      "timestamp": "2026-05-26T10:37:00.426743",
-      "post_id": "1tnzeql",
-      "subreddit": "glasgow",
-      "title": "Potentially moving to Dunoon - thoughts?",
-      "author": "Particular-Lime1651",
-      "score": 26,
-      "created_utc": 1779779764.0,
-      "matched_keywords": [
-        "discount"
-      ],
-      "url": "https://reddit.com/r/glasgow/comments/1tnzeql/potentially_moving_to_dunoon_thoughts/"
-    },
-    {
-      "timestamp": "2026-06-04T13:47:24.218246",
-      "post_id": "1twleak",
-      "subreddit": "glasgow",
-      "title": "Gig at Hampden",
-      "author": "SixShot26",
-      "score": 4,
-      "created_utc": 1780574026.0,
-      "matched_keywords": [
-        "spare ticket"
-      ],
-      "url": "https://reddit.com/r/glasgow/comments/1twleak/gig_at_hampden/"
-    },
-    {
-      "timestamp": "2026-06-04T13:47:26.921584",
-      "post_id": "1twls99",
+      "timestamp": "2026-12-15T19:54:35.462392",
+      "post_id": "1ylmeue",
       "subreddit": "glasgowmarket",
-      "title": "Anyone interested in \u00a380 voucher for participating in a study?",
-      "author": "Avodaddi",
-      "score": 2,
-      "created_utc": 1780575021.0,
+      "title": "Recording Studio Voucher",
+      "author": "beatsbyaxor",
+      "score": 3,
+      "created_utc": 1797356770.0,
       "matched_keywords": [
         "voucher"
       ],
-      "url": "https://reddit.com/r/glasgowmarket/comments/1twls99/anyone_interested_in_80_voucher_for_participating/"
-    },
-    {
-      "timestamp": "2026-06-09T08:49:52.191505",
-      "post_id": "1u0wv2s",
-      "subreddit": "glasgowmarket",
-      "title": "chinaskis scotland vs haiti",
-      "author": "Competitive_Main_475",
-      "score": 2,
-      "created_utc": 1780985840.0,
-      "matched_keywords": [
-        "spare ticket"
-      ],
-      "url": "https://reddit.com/r/glasgowmarket/comments/1u0wv2s/chinaskis_scotland_vs_haiti/"
+      "url": "https://reddit.com/r/glasgowmarket/comments/1ylmeue/recording_studio_voucher/"
     }
   ],
   "keywords_stats": {
@@ -141,8 +24,8 @@
       "last_match": "2026-05-26T10:37:00.426549"
     },
     "voucher": {
-      "count": 13,
-      "last_match": "2026-06-04T13:47:26.921532"
+      "count": 14,
+      "last_match": "2026-12-15T19:54:35.462312"
     },
     "spare ticket": {
       "count": 39,
@@ -167,8 +50,8 @@
       "last_match": "2026-06-04T13:47:24.218251"
     },
     "glasgowmarket": {
-      "count": 19,
-      "last_match": "2026-06-09T08:49:52.191510"
+      "count": 20,
+      "last_match": "2026-12-15T19:54:35.462396"
     }
   },
   "user_stats": {
@@ -523,15 +406,19 @@
     "Competitive_Main_475": {
       "count": 1,
       "last_post": "2026-06-09T08:49:52.191514"
+    },
+    "beatsbyaxor": {
+      "count": 1,
+      "last_post": "2026-12-15T19:54:35.462398"
     }
   },
   "filter_stats": {
-    "total_posts_checked": 1206250,
-    "keyword_matches": 108,
-    "excluded_by_keywords": 824,
-    "excluded_by_user_quality": 132122,
+    "total_posts_checked": 1206350,
+    "keyword_matches": 109,
+    "excluded_by_keywords": 826,
+    "excluded_by_user_quality": 132137,
     "excluded_by_score": 0,
-    "excluded_by_deduplication": 22426
+    "excluded_by_deduplication": 22427
   },
-  "last_updated": "2026-06-14T01:41:44.849833"
+  "last_updated": "2026-12-15T19:54:45.609695"
 }
