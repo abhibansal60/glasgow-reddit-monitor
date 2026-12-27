@@ -448,12 +448,12 @@
     }
   },
   "filter_stats": {
-    "total_posts_checked": 1211350,
+    "total_posts_checked": 1211450,
     "keyword_matches": 111,
-    "excluded_by_keywords": 845,
-    "excluded_by_user_quality": 132541,
+    "excluded_by_keywords": 846,
+    "excluded_by_user_quality": 132546,
     "excluded_by_score": 0,
     "excluded_by_deduplication": 22441
   },
-  "last_updated": "2026-12-27T02:16:08.581338"
+  "last_updated": "2026-12-27T09:12:14.662385"
 }
