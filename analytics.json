@@ -39,6 +39,19 @@
         "free ticket"
       ],
       "url": "https://reddit.com/r/glasgow/comments/1ym7kxr/avengers_doomsday_ticket_glasgow_fort_1915/"
+    },
+    {
+      "timestamp": "2026-12-31T19:30:10.464026",
+      "post_id": "1yy4jst",
+      "subreddit": "glasgowmarket",
+      "title": "Spare Adela Ticket?",
+      "author": "mangojuice_84",
+      "score": 3,
+      "created_utc": 1798725223.0,
+      "matched_keywords": [
+        "spare ticket"
+      ],
+      "url": "https://reddit.com/r/glasgowmarket/comments/1yy4jst/spare_adela_ticket/"
     }
   ],
   "keywords_stats": {
@@ -55,8 +68,8 @@
       "last_match": "2026-12-15T19:54:35.462312"
     },
     "spare ticket": {
-      "count": 40,
-      "last_match": "2026-12-16T19:27:13.075055"
+      "count": 41,
+      "last_match": "2026-12-31T19:30:10.463964"
     },
     "giveaway": {
       "count": 5,
@@ -77,8 +90,8 @@
       "last_match": "2026-12-16T19:27:14.489882"
     },
     "glasgowmarket": {
-      "count": 20,
-      "last_match": "2026-12-15T19:54:35.462396"
+      "count": 21,
+      "last_match": "2026-12-31T19:30:10.464031"
     }
   },
   "user_stats": {
@@ -445,15 +458,19 @@
     "HobgoblinArisen": {
       "count": 1,
       "last_post": "2026-12-16T19:27:14.489885"
+    },
+    "mangojuice_84": {
+      "count": 1,
+      "last_post": "2026-12-31T19:30:10.464034"
     }
   },
   "filter_stats": {
-    "total_posts_checked": 1212950,
-    "keyword_matches": 111,
-    "excluded_by_keywords": 853,
-    "excluded_by_user_quality": 132643,
+    "total_posts_checked": 1213050,
+    "keyword_matches": 112,
+    "excluded_by_keywords": 854,
+    "excluded_by_user_quality": 132649,
     "excluded_by_score": 0,
     "excluded_by_deduplication": 22449
   },
-  "last_updated": "2026-12-31T11:55:36.776479"
+  "last_updated": "2026-12-31T19:30:14.029871"
 }
