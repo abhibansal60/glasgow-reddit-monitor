@@ -52,6 +52,19 @@
         "spare ticket"
       ],
       "url": "https://reddit.com/r/glasgowmarket/comments/1yy4jst/spare_adela_ticket/"
+    },
+    {
+      "timestamp": "2027-01-01T00:54:17.435861",
+      "post_id": "1yyfclq",
+      "subreddit": "glasgow",
+      "title": "Wanted - spare ticket to Berkeley suite",
+      "author": "CyclePrevious9043",
+      "score": 0,
+      "created_utc": 1798754848.0,
+      "matched_keywords": [
+        "spare ticket"
+      ],
+      "url": "https://reddit.com/r/glasgow/comments/1yyfclq/wanted_spare_ticket_to_berkeley_suite/"
     }
   ],
   "keywords_stats": {
@@ -68,8 +81,8 @@
       "last_match": "2026-12-15T19:54:35.462312"
     },
     "spare ticket": {
-      "count": 41,
-      "last_match": "2026-12-31T19:30:10.463964"
+      "count": 42,
+      "last_match": "2027-01-01T00:54:17.435773"
     },
     "giveaway": {
       "count": 5,
@@ -86,8 +99,8 @@
   },
   "subreddit_stats": {
     "glasgow": {
-      "count": 90,
-      "last_match": "2026-12-16T19:27:14.489882"
+      "count": 91,
+      "last_match": "2027-01-01T00:54:17.435867"
     },
     "glasgowmarket": {
       "count": 21,
@@ -462,15 +475,19 @@
     "mangojuice_84": {
       "count": 1,
       "last_post": "2026-12-31T19:30:10.464034"
+    },
+    "CyclePrevious9043": {
+      "count": 1,
+      "last_post": "2027-01-01T00:54:17.435870"
     }
   },
   "filter_stats": {
-    "total_posts_checked": 1213050,
-    "keyword_matches": 112,
-    "excluded_by_keywords": 854,
-    "excluded_by_user_quality": 132649,
+    "total_posts_checked": 1213150,
+    "keyword_matches": 113,
+    "excluded_by_keywords": 855,
+    "excluded_by_user_quality": 132655,
     "excluded_by_score": 0,
     "excluded_by_deduplication": 22449
   },
-  "last_updated": "2026-12-31T19:30:14.029871"
+  "last_updated": "2027-01-01T00:54:19.813246"
 }
